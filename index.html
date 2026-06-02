@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>慢慢走的人｜電影籌資企劃</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="回到首頁">
+        <span class="brand-mark"></span>
+        <span data-bind="filmTitle">慢慢走的人</span>
+      </a>
+      <nav class="main-nav" aria-label="主要導覽">
+        <a href="#story">故事</a>
+        <a href="#funding">籌資</a>
+        <a href="#characters">互動</a>
+        <a href="#marketing">行銷</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-band">
+        <div class="hero-copy">
+          <p class="eyebrow" data-bind="genre">人生劇情片 / 家庭溫情 / 成長療癒</p>
+          <h1 data-bind="filmTitle">慢慢走的人</h1>
+          <p class="hero-line" data-bind="logline">
+            一個在城市裡迷失的男人，回到故鄉後，從父親留下的木箱裡重新理解愛與人生。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#funding">支持拍攝</a>
+            <a class="button ghost" href="#characters">進入角色文本</a>
+          </div>
+        </div>
+        <figure class="hero-visual">
+          <img data-bind-src="heroImage" src="assets/film-key-visual.svg" alt="電影慢慢走的人冷色調主視覺" />
+          <figcaption>
+            <span>城市</span>
+            <span>故鄉</span>
+            <span>舊物</span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="story" class="story section-band">
+        <div class="section-heading">
+          <p class="eyebrow">Film Proposal</p>
+          <h2>故事核心</h2>
+        </div>
+        <div class="story-grid">
+          <article>
+            <h3>企劃理念</h3>
+            <p data-bind="concept">
+              本片想拍的不是一個人如何成功，而是一個人如何承認自己累了，如何在失去之後重新理解愛。
+            </p>
+          </article>
+          <article>
+            <h3>觀眾共鳴</h3>
+            <p data-bind="audience">
+              面向 25 至 45 歲都市工作者、離鄉青年、中年轉折族群，以及喜愛家庭與人生題材的觀眾。
+            </p>
+          </article>
+          <article>
+            <h3>宣傳標語</h3>
+            <p data-bind="tagline">人生不是只有撐下去一種活法。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="funding" class="funding section-band">
+        <div class="section-heading">
+          <p class="eyebrow">Crowdfunding</p>
+          <h2>籌資進度</h2>
+        </div>
+        <div class="funding-layout">
+          <div class="progress-panel">
+            <div class="funding-stats">
+              <div>
+                <span>已募資</span>
+                <strong id="raisedAmount">NT$0</strong>
+              </div>
+              <div>
+                <span>目標</span>
+                <strong id="targetAmount">NT$0</strong>
+              </div>
+              <div>
+                <span>達成率</span>
+                <strong id="fundingPercent">0%</strong>
+              </div>
+            </div>
+            <div class="progress-track" aria-label="籌資進度">
+              <span id="progressBar"></span>
+            </div>
+            <div class="pledge-row" id="pledgeButtons" aria-label="支持方案"></div>
+          </div>
+
+          <aside class="impact-panel">
+            <h3>你的支持會被用在哪裡</h3>
+            <ul id="budgetList"></ul>
+          </aside>
+        </div>
+      </section>
+
+      <section id="characters" class="characters section-band">
+        <div class="section-heading">
+          <p class="eyebrow">Audience Interaction</p>
+          <h2>角色文本互動</h2>
+        </div>
+        <div class="interaction-layout">
+          <div class="character-tabs" id="characterTabs" role="tablist" aria-label="選擇角色"></div>
+          <div class="dialogue-console">
+            <div class="console-topline">
+              <span id="activeRole">林向遠</span>
+              <span id="activeRoleNote">35歲，城市廣告企劃</span>
+            </div>
+            <div class="message-window" id="messageWindow" aria-live="polite"></div>
+            <div class="prompt-row" id="promptButtons" aria-label="可選擇的提問"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="marketing" class="marketing section-band">
+        <div class="section-heading">
+          <p class="eyebrow">Marketing Plan</p>
+          <h2>行銷與預算比例</h2>
+        </div>
+        <div class="marketing-layout">
+          <div class="budget-ring" aria-label="行銷預算比例">
+            <span id="marketingPercent">28%</span>
+            <small>行銷預算占總預算</small>
+          </div>
+          <div class="marketing-copy">
+            <p id="marketingSummary"></p>
+            <div class="channel-list" id="channelList"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="final-cta section-band">
+        <p class="eyebrow">Join The Film</p>
+        <h2>讓這部電影慢慢走到觀眾面前</h2>
+        <p>
+          支持者不只是資金來源，也是第一批和角色對話、分享故事、擴散議題的觀眾。
+        </p>
+        <a class="button primary" href="#funding">查看支持方案</a>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
